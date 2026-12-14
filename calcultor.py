@@ -34,12 +34,3 @@ while True:
         break
     else:
         print("please enter yes or no:")
-        
-
-
-
-
-
-
-          
-
